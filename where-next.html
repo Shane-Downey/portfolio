@@ -1,35 +1,46 @@
-	<!doctype html>
-	<html lang="en">
-	<head>
-		<meta charset="utf-8">
-		<meta name="viewport" content="width=device-width, initial-scale=1">
-		<title>Where Next</title>
-		<link rel="preconnect" href="https://fonts.googleapis.com">
-		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-		<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
-		<link rel="stylesheet" href="portfolio.css">
-	</head>
-	<body>
-		<header class="shell topbar">
-			<a class="wordmark" href="index.html" aria-label="Shane Downey, home"><span class="mark"><img src="shane-downey.svg" alt=""></span><span>Shane Downey</span></a>
-			<nav aria-label="Main navigation">
-				<a href="index.html">About Me</a>
-                <a href="learn-more.html">Learn More</a>
-                <a href="what-ive-learned.html">What I've Learned</a>
-                <a href="professional-and-industry.html">Professional &amp; Industry</a>
-				<a href="beyond.html">Beyond the Classroom</a>
-				<a href="developement.html">Development</a>
-				<a href="where-next.html" aria-current="page">Where Next</a>
-			</nav>
-		</header>
-		<main class="shell page">
-			<header class="page-heading"><h1 class="page-title">Where Next</h1></header>
-			<div class="spaces">
-				<label class="space"><span class="space-label">SPACE 01</span><textarea class="space-input" aria-label="Space 1"></textarea></label>
-				<label class="space"><span class="space-label">SPACE 02</span><textarea class="space-input" aria-label="Space 2"></textarea></label>
-				<label class="space"><span class="space-label">SPACE 03</span><textarea class="space-input" aria-label="Space 3"></textarea></label>
-			</div>
-		</main>
-		<footer class="shell footer"><a class="wordmark" href="index.html"><span class="mark"><img src="shane-downey.svg" alt=""></span><span>Shane Downey</span></a></footer>
-	</body>
-	</html>
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Where Next</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="portfolio.css">
+</head>
+<body>
+	<header class="shell topbar">
+		<a class="wordmark" href="index.html" aria-label="Shane Downey, home">
+			<span class="mark"><img src="shane-downey.svg" alt=""></span>
+			<span>Shane Downey</span>
+		</a>
+		<nav data-shared-nav aria-label="Main navigation"></nav>
+	</header>
+
+	<main class="shell page">
+		<header class="page-heading"><h1 class="page-title">Where Next</h1></header>
+		<div class="spaces">
+			<section class="space"><h2 class="space-label">SPACE 01</h2><div class="space-content">
+				<p>
+					Every experience adds another piece to the picture. This space is a place to share the moments, interests, and ideas that have shaped my path so far.
+				</p>
+			</div></section>
+			<section class="space"><h2 class="space-label">SPACE 02</h2><div class="space-content">
+				<p>
+					Learning happens through curiosity, practice, and paying attention to the people around us.
+					These are the lessons and perspectives I continue to carry forward.
+				</p>
+			</div></section>
+			<section class="space"><h2 class="space-label">SPACE 03</h2><div class="space-content">
+				<p>
+					The next chapter is built from small steps: trying new things, reflecting on what works, and staying open to opportunities that lead somewhere unexpected.
+				</p>
+			</div></section>
+		</div>
+	</main>
+
+	<footer class="shell footer" data-shared-footer></footer>
+	<script src="shared-layout.js"></script>
+</body>
+</html>
