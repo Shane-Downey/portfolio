@@ -12,30 +12,89 @@
 <body>
 	<header class="shell topbar">
 		<a class="wordmark" href="index.html" aria-label="Shane Downey, home">
-			<span class="mark"><img src="shane-downey.svg" alt=""></span>
+			<span class="mark"><img src="images/shane-downey.svg" alt=""></span>
 			<span>Shane Downey</span>
 		</a>
 		<nav data-shared-nav aria-label="Main navigation"></nav>
 	</header>
 
 	<main class="shell page">
-		<header class="page-heading"><h1 class="page-title">Learn More</h1></header>
+		<header class="page-heading"><h1 class="page-title">My Projects</h1></header>
 		<div class="spaces">
-			<section class="space"><h2 class="space-label">SPACE 01</h2><div class="space-content">
+			<section class="space"><h2 class="space-label">Python Chess Bots</h2><div class="space-content">
 				<p>
-					Every experience adds another piece to the picture. 
-					This space is a place to share the moments, interests, and ideas that have shaped my path so far.
+					<a href="https://github.com/Shane-Downey/ChessBot" target="_blank" rel="noopener noreferrer">Github Repository Link</a><br><br>
+
+					Several chess bots that implement and demonstrate different strategies. Built in Python and runs in the terminal.<br>
+					Includes strategies such as GreedyAI, which takes the highest value piece on any given turn, and DefensiveAI, which moves such that a GreedyAI would not capture high value pieces.<br>
+					Each bot builds its strategy on the previous simpler ones, resulting in a final bot that has an estimated ELO of 400-500 (Enough to beat a beginner)<br>
+					The foundation of the project is a library called Python-Chess for the board setup and move inputs.<br><br>
+
+					If I were to remake/continue working on this project, I would definitely rewrite it in a different language, such as Java or C.<br>
+					As it is, the highest bot takes a long time to find its best move. Faster languages would allow me to make it faster, for the same strength, or search deeper depth moves in the same time.<br>
 				</p>
 			</div></section>
-			<section class="space"><h2 class="space-label">SPACE 02</h2><div class="space-content">
+			<section class="space"><h2 class="space-label">Computer Hardware Display</h2><div class="space-content">
 				<p>
-					Learning happens through curiosity, practice, and paying attention to the people around us.
-					These are the lessons and perspectives I continue to carry forward.
+					<a href="https://github.com/Shane-Downey/CompOrgProject" target="_blank" rel="noopener noreferrer">Github Repository Link</a><br><br>
+
+					A group project that gathers and displays info on a Linux machines hardware. Written in C and runs in the terminal.<br>
+					I worked on gathering the data for PCI devices and the CPU, and then passing that data through a function written by a team member to get human readable information.<br>
+					This project was my first time writing C, and while it was challenging at first I managed to understand and implement key aspects of the final result.<br>
+					As this was a group project, I made a significant effort to comment and document all of my code to explain it to my group properly.<br><br>
+
+					If I were to continue working on this project, I would implement my newly learned C in the time since to create neater and faster code.<br>
+					Had I known C at the time of this project, I would have liked to work on some of the more complex aspects, such as threading and memory hierarchy.<br>
 				</p>
 			</div></section>
-			<section class="space"><h2 class="space-label">SPACE 03</h2><div class="space-content">
+			<section class="space"><h2 class="space-label">Trivia Site</h2><div class="space-content">
 				<p>
-					The next chapter is built from small steps: trying new things, reflecting on what works, and staying open to opportunities that lead somewhere unexpected.
+					<a href="https://quizzing.whop.site/play" target="_blank" rel="noopener noreferrer">Active Site Link</a><br>
+					<a href="https://github.com/Shane-Downey/TriviaSite" target="_blank" rel="noopener noreferrer">Github Repository Link</a><br><br>
+
+					A trivia game site made during a Whop Hackathon hosted by John Hill. Agentical code and runs in the browser.<br>
+					The foundation of the site was built by an agent on the Whop site. I then changed and added more questions, increased the difficulty and implemented account creation.<br>
+					At the moment I am leaving this project to the side, as the amount built by the agent during the Hackathon is daunting to parse through fully. I would very much like to return to this project eventually, or possiblyrestart from the basics.<br><br>
+
+					If I were to continue working on this project, I would definitely retune the sites design and appearance. As it is, it doesn't carry its own signature look.<br>
+					I would also love to keep adding new questions, build a stable userbase and create community through this site. Potentially once I have enough questions I could also create some sort of subscription/purchase options.<br>
+				</p>
+			</div></section>
+			<section class="space"><h2 class="space-label">Blog Site</h2><div class="space-content">
+				<p>
+					<a href="https://d3pqwj4zv6onyb.cloudfront.net/index.html" target="_blank" rel="noopener noreferrer">Active Site Link</a><br>
+					<a href="https://github.com/Shane-Downey/CS4421-astroblog" target="_blank" rel="noopener noreferrer">Github Repository Link</a><br><br>
+
+					A blog site that I used to learn about CI/CD pipelines and static/dynamic site deployments. Written with the Astro framework and runs in the browser.<br>
+					This blog is a static site deployed with AWS CDK. During the developement of this project, I also deployed a dynamic dockerfile, which I took down because it wasn't necessary for the scale of the project.<br>
+					CI/CD pipelines are in place on the github for this project. Any changes I push are passed through unit testing and if that passes the live deployment is updated.<br><br>
+
+					If I were to continue working on this project I would like to create something more interactive that would require the scale of a dynamic deploy.<br>
+				</p>
+			</div></section>
+		</div>
+
+		<header class="page-heading about-section"><h1 class="page-title">Past Experience</h1></header>
+		<div class="spaces">
+			<section class="space"><h2 class="space-label">Gigi's Pizza</h2><div class="space-content">
+				<p>
+					Summer 2025<br><br>
+
+					At Gigi's I managed critical parts of the business’s daily pipeline, often being the first in in the morning. <br>
+					I prepared dough and ingredients for the pizzas and received deliveries.<br>
+					I helped to train two people to operate specialized equipment and machinery.<br><br>
+
+					This job taught me to work well under pressure, adapt quickly to critical issues and to communicate well with others.<br>
+				</p>
+			</div></section>
+			<section class="space"><h2 class="space-label">Bantry Library</h2><div class="space-content">
+				<p>
+					Transition Year Work Experience 2024<br><br>
+
+					At the library I worked with the inventory system, entering returned and new books to the database.<br>
+					I was also tasked with reshelving books, meaning I had to quickly learn the workings of the pre-existing organisation.<br><br>
+
+					This job taught me to adapt quickly to already built systems and to find ways to optimise linear and simple workflows.<br>
 				</p>
 			</div></section>
 		</div>
