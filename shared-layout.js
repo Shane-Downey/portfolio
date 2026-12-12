@@ -2,7 +2,7 @@ const navigationItems = [
 	["index.html", "About Me"],
 	["learn-more.html", "Learn More"],
 	["what-ive-learned.html", "What I've Learned"],
-	//["professional-and-industry.html", "Professional &amp; Industry"],
+	["professional-and-industry.html", "Industry Events"],
 	//["beyond.html", "Beyond the Classroom"],
 	//["developement.html", "Development"],
 	["where-next.html", "Where Next"],
